@@ -262,5 +262,17 @@
     "rental_sub_formal": 28,
     "supply_missing_kd": 26,
     "supply_tenanted": 8
+  },
+  "2026-W49": {
+    "ir_pending_offers": 18,
+    "ir_pm_plan_missing": 63,
+    "ir_home_insurance": 147,
+    "ir_missing_client": 73,
+    "rental_unassigned_pm": 0,
+    "rental_ready_to_rent": 48,
+    "rental_missing_lease": 9,
+    "rental_sub_formal": 25,
+    "supply_missing_kd": 27,
+    "supply_tenanted": 8
   }
 }
